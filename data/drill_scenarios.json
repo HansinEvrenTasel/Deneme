@@ -1,0 +1,334 @@
+[
+  {
+    "id": "home_night",
+    "title": "Gece Evde Deprem",
+    "description": "Saat gece 03:00. Derin bir uykudasın. Aniden şiddetli bir sarsıntı başlıyor. Yatak odandasın, yanında bir komodin ve karşıda büyük bir gardırop var. Elektrikler kesildi.",
+    "correct_actions": [
+      "Yatakta kal ve yastıkla başını koru",
+      "Sarsıntı durunca ayakkabı giy (kırık cam riski)",
+      "El fenerini al",
+      "Gaz vanasını kapat",
+      "Sigortayı indir",
+      "Bina dışına çık ve buluşma noktasına git",
+      "Binayı kontrol etmeden tekrar girme"
+    ],
+    "common_mistakes": [
+      "Panikle koşarak dışarı çıkmak",
+      "Asansörü kullanmak",
+      "Mum yakmak (gaz kaçağı olabilir)",
+      "Hasarlı binaya geri dönmek"
+    ],
+    "time_of_day": "gece",
+    "location_type": "ev"
+  },
+  {
+    "id": "office_day",
+    "title": "Gündüz İşyerinde Deprem",
+    "description": "Saat 14:30, ofiste çalışıyorsun. 5. kattasın. Masa başındasın, etrafında bilgisayarlar ve raflar var. Bina sallanmaya başlıyor.",
+    "correct_actions": [
+      "Masanın altına gir (çök-kapan-tutun)",
+      "Masa ayağını tut",
+      "Pencerelerden uzak dur",
+      "Sarsıntı durduğunda merdivenden in",
+      "Toplanma alanına git",
+      "Asansör kullanma"
+    ],
+    "common_mistakes": [
+      "Pencereden atlamaya çalışmak",
+      "Asansöre koşmak",
+      "Eşyalarını toplamak",
+      "Sarsıntı sırasında koşmak"
+    ],
+    "time_of_day": "gündüz",
+    "location_type": "ofis"
+  },
+  {
+    "id": "car_driving",
+    "title": "Araba Sürerken Deprem",
+    "description": "Şehir içinde araba sürüyorsun. Aniden direksiyon kontrolü zorlaşıyor ve yol sallanıyor. Çevrede binalar ve bir üst geçit var.",
+    "correct_actions": [
+      "Yavaşla ve sağa çek",
+      "Motoru kapat",
+      "Araçta kal, emniyet kemeri takılı kalsın",
+      "Üst geçit, köprü ve bina yanından uzak dur",
+      "Sarsıntı bitince araçtan in ve açık alana geç",
+      "Anahtarı araçta bırak (acil araçlar için)"
+    ],
+    "common_mistakes": [
+      "Ani fren yapmak",
+      "Köprü veya üst geçit altında durmak",
+      "Araçtan atlayıp koşmak",
+      "Tünelde durmak"
+    ],
+    "time_of_day": "gündüz",
+    "location_type": "araç"
+  },
+  {
+    "id": "outdoor_walking",
+    "title": "Dışarıda Yürürken Deprem",
+    "description": "Sokakta yürüyorsun. Çevrende çok katlı binalar, elektrik direkleri ve büyük ağaçlar var. Zemin sallanmaya başlıyor.",
+    "correct_actions": [
+      "Açık alana koş (park, otopark)",
+      "Binalardan uzaklaş (düşen cam ve moloz)",
+      "Elektrik direklerinden ve tellerden uzak dur",
+      "Yere eğil ve başını koru",
+      "Ağaçlardan uzak dur (devrilme riski)",
+      "Sarsıntı bitince en yakın toplanma alanına git"
+    ],
+    "common_mistakes": [
+      "Bir binanın altına sığınmak",
+      "Koşarak panik yapmak",
+      "Elektrik tellerine yakın durmak",
+      "Binaya girmek"
+    ],
+    "time_of_day": "gündüz",
+    "location_type": "dışarı"
+  },
+  {
+    "id": "mall_shopping",
+    "title": "AVM'de Deprem",
+    "description": "Bir alışveriş merkezinin 2. katındasın. Raf ve vitrinlerle dolu bir mağazadasın. Sarsıntı başlıyor, insanlar panik yapıyor.",
+    "correct_actions": [
+      "Vitrin ve raflardan uzaklaş",
+      "Sağlam bir masanın veya tezgahın altına gir",
+      "Çök-kapan-tutun pozisyonu al",
+      "Merdivenlere koşma, sarsıntıyı bekle",
+      "Sarsıntı durduğunda acil çıkış yönünü takip et",
+      "Asansör kullanma",
+      "Kalabalıktan uzak dur (izdiham riski)"
+    ],
+    "common_mistakes": [
+      "Yürüyen merdivenlere koşmak",
+      "Asansöre binmek",
+      "Kalabalıkla birlikte panikle koşmak",
+      "Eşyalarını almak için geri dönmek",
+      "Camlı vitrinlerin yanında durmak"
+    ],
+    "time_of_day": "gündüz",
+    "location_type": "AVM"
+  },
+  {
+    "id": "school_classroom",
+    "title": "Okulda Ders Sırasında Deprem",
+    "description": "Okulda 3. kat bir sınıftasın. Öğretmen ders anlatırken aniden şiddetli sarsıntı başlıyor. Sınıfta 30 öğrenci var, bazıları çığlık atıyor. Pencereler büyük ve kapıya uzaksın.",
+    "correct_actions": [
+      "Sıranın altına gir (çök-kapan-tutun)",
+      "Sıra ayağını sıkıca tut",
+      "Pencere ve camlardan uzak dur",
+      "Sakin ol ve diğerlerini sakinleştir",
+      "Sarsıntı durunca öğretmenin yönlendirmesini bekle",
+      "Merdiveni kullanarak düzenli şekilde tahliye ol",
+      "Toplanma alanında yoklama yap"
+    ],
+    "common_mistakes": [
+      "Kapıya doğru koşmak",
+      "Sıranın altına girmeden ayakta durmak",
+      "Sarsıntı sırasında binadan çıkmaya çalışmak",
+      "Asansör kullanmak",
+      "Eşyalarını toplamaya çalışmak"
+    ],
+    "time_of_day": "gündüz",
+    "location_type": "okul"
+  },
+  {
+    "id": "kitchen_cooking",
+    "title": "Mutfakta Yemek Yaparken Deprem",
+    "description": "Akşam yemeği hazırlıyorsun. Ocakta kaynar su, fırın açık, tezgahta bıçaklar var. Aniden güçlü bir sarsıntı başlıyor. Mutfakta raflar ve dolaplar var.",
+    "correct_actions": [
+      "Hemen ocağı kapat",
+      "Kaynar sıvılardan uzaklaş",
+      "Masanın altına veya güvenli bir köşeye sığın",
+      "Kesici aletlerden uzak dur",
+      "Sarsıntı durduğunda gaz vanasını kapat",
+      "Kırık cam ve dökülen sıvılara dikkat et",
+      "Mutfaktan çıkarken ayakkabı giy"
+    ],
+    "common_mistakes": [
+      "Kaynar tencereyi taşımaya çalışmak",
+      "Ocağı kapatmadan kaçmak",
+      "Düşen eşyaları tutmaya çalışmak",
+      "Gaz vanasını kontrol etmemek"
+    ],
+    "time_of_day": "akşam",
+    "location_type": "ev"
+  },
+  {
+    "id": "elevator_stuck",
+    "title": "Asansörde Deprem",
+    "description": "10 katlı bir binanın asansöründesin, 6. katta. Aniden asansör duruyor ve ışıklar sönüyor. Sarsıntı hissediyorsun. Yanında 2 kişi daha var ve panik yapıyorlar.",
+    "correct_actions": [
+      "Sakin ol ve yanındakileri sakinleştir",
+      "Tüm kat butonlarına bas",
+      "Acil durum butonuna veya alarm ziline bas",
+      "Asansör açılırsa en yakın kattan in",
+      "Kapıyı zorla açmaya çalışma",
+      "Çömelerek kenarda otur ve başını koru",
+      "Kurtarma ekibini bekle"
+    ],
+    "common_mistakes": [
+      "Kapıyı zorla açmaya çalışmak",
+      "Asansörün tavanından çıkmaya çalışmak",
+      "Panikle bağırarak enerji harcamak",
+      "Asansör kabinini sallamak"
+    ],
+    "time_of_day": "gündüz",
+    "location_type": "bina"
+  },
+  {
+    "id": "beach_tsunami",
+    "title": "Sahilde Deprem ve Tsunami Riski",
+    "description": "Deniz kenarında yürüyorsun. Aniden güçlü bir sarsıntı hissediyorsun. Deprem durduğunda deniz anormal şekilde çekiliyor. Çevrende turistler ve satıcılar var.",
+    "correct_actions": [
+      "Sarsıntı sırasında yere çömel ve başını koru",
+      "Deniz çekilmesi tsunami işareti - hemen yüksek yere koş",
+      "En az 30 metre yüksekliğe veya 2 km içeriye git",
+      "Çevredekileri uyar ve birlikte hareket et",
+      "Resmi uyarıyı beklemeden hareket et",
+      "Sahile en az 12 saat dönme",
+      "Yetkililerden bilgi al"
+    ],
+    "common_mistakes": [
+      "Denizin çekilmesini seyretmek",
+      "Sahilde kalmaya devam etmek",
+      "Eşyalarını almak için geri dönmek",
+      "Arabayla kaçmaya çalışmak (trafik sıkışır)",
+      "Sadece birkaç metre yükselip yeterli sanmak"
+    ],
+    "time_of_day": "gündüz",
+    "location_type": "sahil"
+  },
+  {
+    "id": "aftershock_building",
+    "title": "Ana Deprem Sonrası Artçı Sarsıntı",
+    "description": "Büyük bir deprem oldu, bina hasar gördü ama ayakta. İçeride kalıp eşyalarını toparlıyorsun. Aniden güçlü bir artçı sarsıntı başlıyor. Duvarlarda çatlaklar, tavandan toz dökülüyor.",
+    "correct_actions": [
+      "Hemen binayı terk et",
+      "Merdiveni kullan, asansöre binme",
+      "Hasarlı duvar ve sütunlardan uzak dur",
+      "Başını çanta veya kollarınla koru",
+      "Açık alana çıkınca binadan uzaklaş",
+      "Hasarlı binaya bir daha girme",
+      "Toplanma noktasına git ve yetkililerle iletişime geç"
+    ],
+    "common_mistakes": [
+      "Hasarlı binada kalmaya devam etmek",
+      "Eşyalarını almak için geri girmek",
+      "Binanın yanında durmak (cephe düşebilir)",
+      "Hasar değerlendirmesini kendin yapmaya çalışmak"
+    ],
+    "time_of_day": "gündüz",
+    "location_type": "bina"
+  },
+  {
+    "id": "metro_underground",
+    "title": "Metroda Deprem",
+    "description": "Kalabalık bir metro vagonundasın, tünel içindesin. Aniden tren duruyor ve sarsıntı başlıyor. Işıklar yanıp sönüyor, yolcular panik yapıyor.",
+    "correct_actions": [
+      "Tutunma barına sıkı tutun",
+      "Yere çömel ve başını koru",
+      "Sakin ol, panik yapma",
+      "Kapıları açmaya çalışma",
+      "Metro görevlisinin anonsunu bekle",
+      "Talimat gelince düzenli şekilde tahliye ol",
+      "Ray üzerinde yürürken elektrik hatlarına dikkat et"
+    ],
+    "common_mistakes": [
+      "Kapıları zorla açıp tünele atlamak",
+      "Raylara inmek (elektrik riski)",
+      "Kalabalıkta itişerek çıkışa koşmak",
+      "Acil fren kolunu çekmek (yetkili değilsen)"
+    ],
+    "time_of_day": "gündüz",
+    "location_type": "metro"
+  },
+  {
+    "id": "bathroom_home",
+    "title": "Banyoda Deprem",
+    "description": "Duş alıyorsun, üzerinde sadece havlu var. Güçlü bir sarsıntı başlıyor. Banyoda ayna, cam duş kabini ve seramik fayanslar var. Elektrik kesildi.",
+    "correct_actions": [
+      "Duştan/küvetten çık ve yere çömel",
+      "Ayna ve cam duş kabininden uzaklaş",
+      "Lavabonun veya küvetin yanına sığın",
+      "Başını havlu veya kollarınla koru",
+      "Sarsıntı durunca ayakkabı ve kıyafet giy",
+      "Kırık seramik ve camlara dikkat ederek çık",
+      "Binayı terk et"
+    ],
+    "common_mistakes": [
+      "Cam duş kabininde kalmak",
+      "Yalın ayak koşmak (kırık cam)",
+      "Aynanın altında durmak",
+      "Sarsıntı sırasında ıslak zeminde koşmak (kayma riski)"
+    ],
+    "time_of_day": "gece",
+    "location_type": "ev"
+  },
+  {
+    "id": "disabled_person",
+    "title": "Engelli veya Yaşlı Biriyle Deprem",
+    "description": "Evde 80 yaşında, yürüme güçlüğü çeken büyükannenle birliktesIn. 4. kattasınız. Şiddetli sarsıntı başlıyor. Büyükannen korkudan donakalıyor.",
+    "correct_actions": [
+      "Büyükanneyi sakinleştir ve yönlendir",
+      "Onu sağlam bir masanın yanına veya altına yerleştir",
+      "Başını yastık veya minder ile koru",
+      "Sarsıntı durduğunda ilaçlarını al",
+      "Merdivenden inmesine yardım et (asansör yasak)",
+      "Gerekirse sırtında taşı veya komşulardan yardım iste",
+      "Toplanma alanında yanından ayrılma"
+    ],
+    "common_mistakes": [
+      "Onu yalnız bırakıp kaçmak",
+      "Sarsıntı sırasında taşımaya çalışmak",
+      "İlaçlarını almadan çıkmak",
+      "Asansör kullanmak"
+    ],
+    "time_of_day": "gündüz",
+    "location_type": "ev"
+  },
+  {
+    "id": "gas_leak_after",
+    "title": "Deprem Sonrası Gaz Kaçağı",
+    "description": "Deprem bitti, evdesin. Mutfakta güçlü bir gaz kokusu alıyorsun. Elektrik gelip gidiyOR ve komşuların kapını çalıyor.",
+    "correct_actions": [
+      "Elektrik düğmesine ve prize dokunma",
+      "Pencere ve kapıları aç (havalandır)",
+      "Gaz vanasını kapat",
+      "Kibrit, çakmak, mum yakma",
+      "Binayı hemen terk et",
+      "Komşuları uyar",
+      "Dışarıdan 187 (doğalgaz acil) ve itfaiyeyi ara",
+      "Yetkililer gelene kadar binaya girme"
+    ],
+    "common_mistakes": [
+      "Işık açmak veya kapatmak (kıvılcım riski)",
+      "Mum veya çakmak yakmak",
+      "Gaz vanasını kapatmadan çıkmak",
+      "Telefonu evin içinde kullanmak (kıvılcım riski)",
+      "Gaz kokusunu önemsememek"
+    ],
+    "time_of_day": "gece",
+    "location_type": "ev"
+  },
+  {
+    "id": "camping_outdoor",
+    "title": "Kamp Alanında Deprem",
+    "description": "Dağda kamp yapıyorsun. Gece çadırda uyurken güçlü bir sarsıntı hissediyorsun. Çevrede ağaçlar, kayalıklar ve dik bir yamaç var. Cep telefonu çekmiyor.",
+    "correct_actions": [
+      "Çadırdan hemen çık",
+      "Açık ve düz bir alana git",
+      "Yamaç, kayalık ve ağaçlardan uzaklaş",
+      "Heyelan riski olan bölgelerden uzak dur",
+      "El fenerini kullan",
+      "Artçı sarsıntılara hazırlıklı ol",
+      "Gün ışıyınca güvenli bir rota belirle ve kamp alanını terk et"
+    ],
+    "common_mistakes": [
+      "Çadırda kalmak",
+      "Yamaç altında beklemek (kaya düşmesi)",
+      "Karanlıkta tanımadığın yolda yürümek",
+      "Dere yatağına sığınmak (sel/heyelan riski)"
+    ],
+    "time_of_day": "gece",
+    "location_type": "doğa"
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "during_earthquake": {
+    "title": "Deprem Anında Yapılacaklar",
+    "items": [
+      "ÇÖK-KAPAN-TUTUN: Yere çök, sağlam bir masanın altına gir, masa ayağını tut",
+      "Kapı eşiğine geçme — bu eski ve YANLIŞ bir bilgidir, modern binalarda kapı eşiği güvenli değildir",
+      "Asansör kullanma, merdivenleri de deprem sırasında kullanma",
+      "Cam, pencere, ayna ve ağır mobilyalardan uzak dur",
+      "Mutfakta isen ocağı kapat ve mutfaktan çık",
+      "Dışarıdaysan binalardan, elektrik direklerinden ve ağaçlardan uzaklaş",
+      "Araçtaysan sağa çek, dur, motoru kapat, araçta kal",
+      "Enkaz altındaysan: hareket etme, enerji harcama, düdük çal veya sert bir yere vur, bağırma (toz solursun)",
+      "Panik yapma — deprem genellikle 10-30 saniye sürer"
+    ]
+  },
+  "after_earthquake": {
+    "title": "Deprem Sonrası Yapılacaklar",
+    "items": [
+      "Gaz vanasını HEMEN kapat (gaz kaçağı en büyük tehlike)",
+      "Elektrik sigortasını indir",
+      "Hasarlı binaya KESİNLİKLE girme — artçıl depremler çökertebilir",
+      "Artçıl depremlere hazır ol — saatlerce hatta günlerce sürebilir",
+      "Telefonda arama yapma, SMS gönder (SMS daha az bant genişliği kullanır)",
+      "Uçak moduna al, sadece SMS için aç (pil ömrü 5-7 kat uzar)",
+      "Yaralıları kontrol et, ÖNCE kendi güvenliğini sağla",
+      "Radyodan AFAD ve resmi açıklamaları dinle",
+      "Önceden belirlenen buluşma noktasına git",
+      "Hasarlı binaların fotoğrafını çek (sigorta için)"
+    ]
+  },
+  "before_earthquake": {
+    "title": "Deprem Öncesi Hazırlık",
+    "items": [
+      "Deprem çantası hazırla ve kolay erişilebilir yere koy",
+      "Aile buluşma noktası belirle (birincil ve ikincil)",
+      "Binanın deprem dayanıklılığını kontrol ettir",
+      "Ağır mobilyaları duvara sabitle",
+      "Su ısıtıcısı, buzdolabı gibi ağır eşyaları sabitle",
+      "Yatak odalarında dolap ve raf yanında yatma",
+      "Gaz vanası ve sigorta yerini tüm aile bireylerine öğret",
+      "İlk yardım eğitimi al",
+      "Yılda en az 2 kez tatbikat yap",
+      "Önemli belgelerin fotokopilerini su geçirmez poşette sakla"
+    ]
+  },
+  "first_aid": {
+    "title": "Temel İlk Yardım",
+    "items": [
+      "KANAMA KONTROLÜ: Temiz bezle basınç uygula, kaldırma, turnike son çare — ama uzuv kopma/ezilme durumunda hemen turnike uygula",
+      "TURNİKE: Yaranın kalbe yakın tarafına, kemik üzerine değil kas üzerine sar, saat yaz",
+      "KIRIK: Hareket ettirme, stabilize et (tahta, karton, rulo gazete), 2 eklemi sabitle",
+      "ŞOK POZİSYONU: Sırt üstü yatır, bacakları 30cm kaldır, üzerini ört",
+      "YANIIK: Soğuk su ile 10 dakika soğut, buz KOYMA, patlatma",
+      "BAŞ YARALANMASI: Hareket ettirme, boynu stabilize et, bilinci kontrol et",
+      "Doğaçlama: kemer = turnike, plastik poşet = göğüs yarası kapatma, temiz tişört = gazlı bez"
+    ]
+  },
+  "water_purification": {
+    "title": "Acil Su Arıtma Yöntemleri",
+    "items": [
+      "KAYNATMA: En güvenilir yöntem. 1 dakika kaynat (rakımda 3 dakika). Tüm bakterileri öldürür",
+      "ÇAMAŞIR SUYU: 1 litre suya 2 damla (kokusuz çamaşır suyu). 30 dakika bekle. Hafif klor kokusu olmalı",
+      "GÜNEŞ: Şeffaf PET şişeye doldur, 6 saat güneşte bırak (SODIS yöntemi). Bulutluysa 2 gün",
+      "FİLTRELEME: Temiz kumaş veya kum+çakıl+kömür katmanlı filtre ile partikül temizle, SONRA kaynat",
+      "İYOT TABLETI: 1 tablet / 1 litre, 30 dakika bekle. Hamileler kullanmamalı"
+    ]
+  },
+  "survival_tips": {
+    "title": "Hayatta Kalma İpuçları",
+    "items": [
+      "VÜCUT ISISI: Zemine direkt yatma (karton/naylon ser), kuru kal (ıslaklık ısı kaybını 25 kat artırır), birbirine sokularak yat",
+      "GAZETE İZOLASYONU: Kıyafet katmanları arasına buruşturulmuş gazete sıkıştır — mükemmel yalıtım sağlar",
+      "SU TOPLAMA: Yağmur suyu toplanabilir (branda/çöp poşeti kullan). Çiğ suyu temiz bezle toplanır",
+      "ENKAZ ALTINDA: Ağzını tişörtla kapat (toz), hareket etme, düzenli aralıklarla ses çıkar, 72 saatten fazla dayanılabilir",
+      "ENERJİ TASARRUFU: Minimum hareket et, vücut ısısını koru, su kaybını azalt",
+      "SİNYAL VERME: Düdük 1.6 km'den duyulur. Ayna ile güneş ışığı yansıtma. Gece fener. 3 kez tekrar = uluslararası acil sinyal"
+    ]
+  }
+}

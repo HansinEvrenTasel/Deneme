@@ -1,0 +1,9 @@
+1. afethazir-ai projesini son haline getir. Eksikleri tamamla ve tüm akışı test et.
+
+2. AfetHazır AI projesinin frontend tasarımını tamamen yeniden yap. Mevcut işlevselliği KORU ama görsel olarak profesyonel, animasyonlu ve etkileyici bir UI/UX oluştur.
+
+3. butonlar ve tuşlar çalışmıyor backend de hata olabilir: Bir hata oluştu, lütfen tekrar deneyin. ve .env dosyası var ama .env.example diye dosya da oluşturmuşsun onları düzelt
+
+4. tatbikat başlat diyince aynı mesajdan 2 tane gönderiyor bunları düzelt ve çeşitlendir
+
+5. son olarak da bu konuşmada sana yazdığım tüm promptları sırayla olacak şekilde ve 1./2./3. diye belirterek prompt.txt dosyası oluştur ve onun içine koy dosyanın içinde ve README.md dosyasını düzenleyip açıklayıcı hale getir ödevin son hali için
